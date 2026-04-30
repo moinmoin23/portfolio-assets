@@ -1,0 +1,33 @@
+In a world increasingly concerned with questions of energy production and raw material shortages, this project explores the potential of desert manufacturing, where energy and material occur in abundance.
+ 
+In this experiment sunlight and sand are used as raw energy and material to produce glass objects using a 3D printing process, that combines natural energy and material with high-tech production technology.
+ 
+Solar-sintering aims to raise questions about the future of manufacturing and triggers dreams of the full utilisation of the production potential of the world’s most efficient energy resource - the sun. Whilst not providing definitive answers, this experiment aims to provide a point of departure for fresh thinking. 
+
+
+---------------------------------------------------------------------------
+
+In August 2010 I took my first solar machine - the Sun-Cutter - to the Egyptian desert in a suitcase. This was a solar-powered, semi-automated low-tech laser cutter, that used the power of the sun to drive it and directly harnessed its rays through a glass ball lens to ‘laser’ cut  2D components using a cam-guided system. The Sun-Cutter produced components in thin plywood with an aesthetic quality that was a curious hybrid of machine-made and “nature craft” due to the crudeness of its mechanism and cutting beam optics, alongside variations in solar intensity due to weather fluctuations.
+
+In the deserts of the world two elements dominate - sun and sand. The former offers a vast energy source of huge potential, the latter an almost unlimited supply of silica in the form of quartz. The experience of working in the desert with the Sun-Cutter led me directly to the idea of a new machine that could bring together these two elements. Silicia sand when heated to melting point and allowed to cool solidifies as glass. This process of converting a powdery substance via a heating process into a solid form is known as sintering and has in recent years become a central process in design prototyping known as 3D printing or SLS (selective laser sintering). These 3D printers use laser technology to create very precise 3D objects from a variety of powdered plastics, resins and metals -  the objects being the exact physical counterparts of the computer-drawn 3D designs inputted by the designer. By using the sun’s rays instead of a laser and sand instead of resins, I had the basis of an entirely new solar-powered machine and production process for making glass objects that taps into the abundant supplies of sun and sand to be found in the deserts of the world.
+ 
+My first manually-operated solar-sintering machine was tested in February 2011 in the Moroccan desert with encouraging results that led to the development of the current larger and fully-automated computer driven version -  the Solar-Sinter. The Solar-Sinter was completed in mid-May and later that month I took this experimental machine to the Sahara desert near Siwa, Egypt, for a two week testing period. The machine and the results of these first experiments presented here represent the initial significant steps towards what I envisage as a new solar-powered production tool of great potential. 
+
+
+---------------------------------------------------------------------------
+
+
+MARKUS KAYSER 
+
+-Born in Germany in 1983.
+-London Metropolitan University, 3D Design (furniture & products), BA (Hons), 2004-2008
+-Royal College of Art, London, Design Products, MA, 2009-2011
+
+
+-To continue this project I am currently looking for funding to further the research, develop the process and its potential.
+
+
+---------------------------------------------------------------------------
+
+copyright by Markus Kayser / MA Design Products / Royal College of Art / 2011www.markuskayser.com / contact@markuskayser.com
+
